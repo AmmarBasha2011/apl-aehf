@@ -1,0 +1,20 @@
+{
+  "name": "aehf",
+  "package": "aehf",
+  "version": "1.0.0",
+  "title": "مكتبة aehf للغة APL",
+  "description": "مكتبة aehf للغة APL. كلمات عربية للغة APL تلف حزمة aehf.",
+  "entry": "aehf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aehf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aehf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aehf"
+}
